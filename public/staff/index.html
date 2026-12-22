@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Consultations | Branham Law</title><link rel="stylesheet" href="desk.css">
+<header><div><img src="../assets/branham-law.webp" alt="Branham Law Offices"><span id="who">Staff access</span><button hidden id="exit">Sign out</button></div></header>
+<main><p role="status" id="message"></p>
+<form id="gate"><small>BRANHAM LAW OFFICES</small><h1>Staff sign-in</h1>
+<label>Email<input id="email" type="email" autocomplete="username" required></label>
+<label>Password<input id="pass" type="password" autocomplete="current-password" required></label>
+<button id="enter">Sign in</button> <button class="plain" type="button" id="forgot">Reset password</button></form>
+<section id="app" hidden>
+<div class="line"><div><small>INTAKE DESK</small><h1>Consultations</h1></div><button id="refresh">Refresh</button></div>
+<div id="stats"></div><div class="tools"><input id="search" type="search" placeholder="Search name or contact" aria-label="Search leads"><select id="stage" aria-label="Status"></select><select id="area" aria-label="Practice area"></select><select id="assignee" aria-label="Assigned staff"></select><label><input type="checkbox" id="due"> Due today or overdue</label></div>
+<div class="layout"><section><div class="line"><h2 id="count"></h2><span>Newest first</span></div><div id="list"></div></section>
+<aside id="detail"><h2 id="name"></h2><p id="received"></p><div id="contact"></div><p id="meeting"></p>
+<form id="edit"><label>Status<select name="stage"></select></label><label>Assigned to<select name="owner"></select></label><label>Follow up by<input type="date" name="due"></label><label>Consultation (Arizona time)<input type="datetime-local" name="appointment"></label><button>Save changes</button><p id="feedback" role="status"></p></form></aside></div>
+<h2>Requests by practice area</h2><div id="bars"></div><p>Conversion = retained clients divided by all requests. Dates and times use Arizona time. Scheduling here does not notify clients.</p>
+</section></main><script type="module" src="session.js"></script></html>
